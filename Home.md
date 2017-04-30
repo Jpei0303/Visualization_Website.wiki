@@ -14,3 +14,6 @@
 ## Command Line cheet sheet
 `cd` = change into a folder  
 `ll` = list everything in a folder that im looking at
+
+## Visualization.pem
+workspace = where the code is at
