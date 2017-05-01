@@ -21,7 +21,7 @@
     //"extra_list_connections": 0,
 
     "connect_timeout": 30,
-    "sftp_flags": ["-o IdentityFile=/Users/justin/Desktop/Visualization.pem"]
+    "sftp_flags": ["-o IdentityFile=/Users/apple/Desktop/Visualization.pem"]
     //"keepalive": 120,
     //"ftp_passive_mode": true,
     //"ftp_obey_passive_host": false,
