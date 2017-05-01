@@ -9,7 +9,7 @@
     "sync_down_on_open": true,
     "sync_same_age": true,
 
-    "host": "ec2-52-33-188-117.us-west-2.compute.amazonaws.com",
+    "host": "ec2-52-32-185-132.us-west-2.compute.amazonaws.com",
     "user": "ubuntu",
     //"password": "password",
     //"port": "22",
