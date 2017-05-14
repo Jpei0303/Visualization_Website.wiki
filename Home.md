@@ -15,5 +15,8 @@
 `cd` = change into a folder  
 `ll` = list everything in a folder that im looking at
 
+## Command Line cheet sheet while on remote machine
+`git push heroku-staging develop:master` = when typed inside your visualization_website folder this updates your website
+
 ## Visualization.pem
 workspace = where the code is at
