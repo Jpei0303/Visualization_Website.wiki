@@ -20,3 +20,6 @@
 
 ## Visualization.pem
 workspace = where the code is at
+
+## Heroku
+`heroku apps:create justin-d3 --remote heroku-production` = setup Heroku
