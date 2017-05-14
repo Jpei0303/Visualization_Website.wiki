@@ -23,3 +23,4 @@ workspace = where the code is at
 
 ## Heroku
 `heroku apps:create justin-d3 --remote heroku-production` = setup Heroku
+`git push heroku-production master:master` = update website at https://justin-d3.herokuapp.com/
