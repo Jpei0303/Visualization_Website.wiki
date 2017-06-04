@@ -1,15 +1,17 @@
+Basic structure of Git:
 1) Working directory: area where you make changes to the files (add/delete stuff)
 
 2) Staging area: bring changes here
 
 3) Repository: changes are saved into the repository as 'commits'
 
+Basic commands:
+
 git init 
 -means initialize, creates new Git Repository 
 
 git status
 -checks contents in the Working Directory and Staging Area 
-
 
 git add filename (filename = name of actual file)
 -add file from Working Directory to Staging Area 
@@ -22,6 +24,11 @@ git commit -m "message" (message = present tense, description of edits, need quo
 
 git log
 -commits stored chronically in Repository, can be viewed through this command 
+-shows SHA (40-character code) to identify the commit, shows commit author, shows date/time of the commit, shows commit message 
+
+Part 2:
+git show HEAD (HEAD commit = the commit you're currently working on)
+-shows everything the git log shows for the HEAD commit, plus all the file changes made 
 
 
 
