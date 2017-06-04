@@ -30,5 +30,11 @@ Part 2:
 git show HEAD (HEAD commit = the commit you're currently working on)
 -shows everything the git log shows for the HEAD commit, plus all the file changes made 
 
+git checkout HEAD filename (filename = name of file)
+-restore your file in the Working Directory to look exactly as it was before your latest commit 
 
+git add filename_1 filename_2 (name of files)
+-can add multiple files at the same time (not just 2) to the Staging Area, these file edits will belong to the same commit 
 
+git reset HEAD filename
+-reset file in Staging Area, this is used if an error is made and you accidentally added the error in the Staging Area, this command will undo the error and not include it in the commit
