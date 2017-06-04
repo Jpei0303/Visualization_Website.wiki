@@ -26,7 +26,7 @@ git log
 -commits stored chronically in Repository, can be viewed through this command 
 -shows SHA (40-character code) to identify the commit, shows commit author, shows date/time of the commit, shows commit message 
 
-Part 2: (more commands)
+Part 2: (commands for undoing changes)
 
 git show HEAD (HEAD commit = the commit you're currently working on)
 -shows everything the git log shows for the HEAD commit, plus all the file changes made 
@@ -42,6 +42,8 @@ git reset HEAD filename
 
 git reset SHA (SHA = first 7 characters of the 40-character SHA code) 
 -the commits after the one you reset to will be gone, HEAD commit is now the commit you reset to
+
+Part 3: (Git branching)
 
 
 
